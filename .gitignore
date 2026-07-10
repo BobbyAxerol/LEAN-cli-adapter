@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Poetry and virtual environments
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+poetry.toml
+
+# LEAN local runtime
+data/
+backtests/
+storage/
+*.log
+*.tmp
+*.bak
+
+# Generated market data and reports
+*.csv
+*.csv.gz
+*.parquet
+*.feather
+*.h5
+*.zip
+*.jsonl
+performance_report.txt
+performance_chart.png
+
+# Keep source/config JSON tracked unless explicitly ignored above.
+!lean.json
+!Eth1hStrategy/config.json
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+secrets/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
